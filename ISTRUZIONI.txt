@@ -1,0 +1,19 @@
+ERREDUE PARRUCCHIERE — PREVIEW STATICA
+
+Dati pubblici integrati:
+- ERREDUE / Parrucchiere Erredue
+- Via Pier Vettori 20/22, 00151 Roma
+- Telefono: 06 9435 8588
+- Email: parrucchiereerredue@gmail.com
+- Instagram: @parrucchiereerredue
+- Orari: martedì-sabato 09:00-19:00
+- Servizi: parrucchiere, barbiere, estetica, piega, taglio, balayage, air touch, trattamenti.
+
+Deploy GitHub Pages:
+Carica index.html, style.css, script.js e videohero.mp4 nella root del repository.
+Nessuna build necessaria.
+
+Asset:
+- Hero video locale: videohero.mp4
+- Lookbook con embed pubblici reali Instagram @parrucchiereerredue
+- Immagine editoriale secondaria temporanea nella sezione visual.
